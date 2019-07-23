@@ -16,16 +16,6 @@ The config file can point to any repository, any branch or tag or hash, and put 
 
 Run manage_externals:
 * ./manage_externals/checkout_externals
-* ls
-**  .git
-** Externals.cfg
-** Externals_community.cfg
-** README.md
-** _config.yml
-** docs
-** lettuce
-** manage_externals
-** tomato
 
 The default config file is Externals.cfg, but any config file can be specified on the command line.
 
