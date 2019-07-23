@@ -21,4 +21,9 @@ The default config file is Externals.cfg, but any config file can be specified o
 
 For example, the default config file could list only the public/open repositories, and a different config file could include the private repositories(for which users would need specific access to clone the restricted repository)
 
+Run manage_externals for a community configuration:
+* rm -rf lettuce tomato
+* ./manage_externals/checkout_externals -e Externals_community.cfg
+
+
 
